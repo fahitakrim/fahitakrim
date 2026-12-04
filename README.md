@@ -10,25 +10,44 @@
   <a href="https://www.facebook.com/profile.php?id=61592810150809"><img src="https://img.shields.io/badge/Facebook-0a0a0d?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
   &nbsp;
   <a href="https://www.instagram.com/voice_of__dreem/"><img src="https://img.shields.io/badge/Instagram-0a0a0d?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  &nbsp;
+  <a href="https://github.com/fahitakrim/my-artifacts/releases"><img src="https://img.shields.io/badge/All_Releases-0a0a0d?style=for-the-badge&logo=github&logoColor=white" alt="All Releases" /></a>
 </p>
 
 <br/>
 
+### My Apps
+
 <p align="center">
-  <a href="https://github.com/fahitakrim/Orbit-Board"><img src="./card_orbit_board.png" width="49%" alt="Orbit-Board" /></a>
-  <a href="https://github.com/fahitakrim/my-artifacts"><img src="./card_my_artifacts.png" width="49%" alt="my-artifacts" /></a>
+  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.0.0/Orbit-Board-v2.0.0-arm64-stable-release.apk">
+    <img src="./app_orbit_board.png" width="49%" alt="Orbit Board — Download APK" />
+  </a>
+  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/v3.6.3/Orbit-Music-v3.6.3.apk">
+    <img src="./app_orbit_music.png" width="49%" alt="Orbit Music — Download APK" />
+  </a>
 </p>
 <p align="center">
-  <a href="https://github.com/fahitakrim/Orbitwall"><img src="./card_orbitwall.png" width="49%" alt="Orbitwall" /></a>
-  <a href="https://github.com/fahitakrim/Web_Template_io"><img src="./card_web_templates.png" width="49%" alt="Web_Template_io" /></a>
+  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.0.0/Orbit-Music-Extended-v1.0.0.apk">
+    <img src="./app_orbit_music_ext.png" width="49%" alt="Orbit Music Extended — Download APK" />
+  </a>
+  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitwall-latest/Orbitwall.apk">
+    <img src="./app_orbitwall.png" width="49%" alt="Orbitwall — Download APK" />
+  </a>
 </p>
+
+<p align="center">
+  <sub>Click any app card to download the latest APK · Browse <a href="https://github.com/fahitakrim/my-artifacts">Release Hub</a> · <a href="https://github.com/fahitakrim/Orbit-Board">Orbit-Board Source</a> · <a href="https://github.com/fahitakrim/Orbitwall">Orbitwall Source</a></sub>
+</p>
+
+<br/>
 
 <p align="center">
   <img src="./stack.png" width="100%" alt="Core Build Stack & AI Workflow Stack" />
 </p>
 
 <p align="center">
-  <sub>More experiments:</sub>&nbsp;&nbsp;
+  <sub>Web &amp; AI:</sub>&nbsp;&nbsp;
+  <a href="https://github.com/fahitakrim/Web_Template_io"><img src="https://img.shields.io/badge/Web__Template__io-0d0d12?style=flat-square" alt="Web_Template_io" /></a>
   <a href="https://github.com/fahitakrim/AI-OrbitVoice"><img src="https://img.shields.io/badge/AI--OrbitVoice-0d0d12?style=flat-square" alt="AI-OrbitVoice" /></a>
   <a href="https://github.com/fahitakrim/AI_discussionhub"><img src="https://img.shields.io/badge/AI__discussionhub-0d0d12?style=flat-square" alt="AI_discussionhub" /></a>
   <a href="https://github.com/fahitakrim/marketlab"><img src="https://img.shields.io/badge/marketlab-0d0d12?style=flat-square" alt="marketlab" /></a>
