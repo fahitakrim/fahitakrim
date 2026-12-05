@@ -1,6 +1,6 @@
 <p align="center">
   <a href="http://localhost:3000">
-    <img src="./hero.png" width="100%" alt="Fahim Takrim — Just love make thing's Fun" />
+    <img src="./hero.png" width="870" alt="Fahim Takrim — Just love make thing's Fun" />
   </a>
 </p>
 
@@ -19,30 +19,21 @@
 ### My Apps
 
 <p align="center">
-  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.0.0/Orbit-Board-v2.0.0-arm64-stable-release.apk">
-    <img src="./app_orbit_board.png" width="49%" alt="Orbit Board — Download APK" />
-  </a>
-  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/v3.6.3/Orbit-Music-v3.6.3.apk">
-    <img src="./app_orbit_music.png" width="49%" alt="Orbit Music — Download APK" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.0.0/Orbit-Music-Extended-v1.0.0.apk">
-    <img src="./app_orbit_music_ext.png" width="49%" alt="Orbit Music Extended — Download APK" />
-  </a>
-  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitwall-latest/Orbitwall.apk">
-    <img src="./app_orbitwall.png" width="49%" alt="Orbitwall — Download APK" />
-  </a>
+  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.1.8/Orbit-Board-v2.1.8-arm64-stable-release.apk"><img src="./app_orbit_board.png" width="430" alt="Orbit Board v2.1.8 — Download APK" /></a>
+  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/v3.6.3/Orbit-Music-v3.6.3.apk"><img src="./app_orbit_music.png" width="430" alt="Orbit Music v3.6.3 — Download APK" /></a>
+  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.0.0/Orbit-Music-Extended-v1.0.0.apk"><img src="./app_orbit_music_ext.png" width="430" alt="Orbit Music Extended v1.0.0 — Download APK" /></a>
+  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitwall-latest/Orbitwall.apk"><img src="./app_orbitwall.png" width="430" alt="Orbitwall v1.1.5 — Download APK" /></a>
 </p>
 
 <p align="center">
-  <sub>Click any app card to download the latest APK · Browse <a href="https://github.com/fahitakrim/my-artifacts">Release Hub</a> · <a href="https://github.com/fahitakrim/Orbit-Board">Orbit-Board Source</a> · <a href="https://github.com/fahitakrim/Orbitwall">Orbitwall Source</a></sub>
+  <sub>Tap any card to download APK · <a href="https://github.com/fahitakrim/my-artifacts">Release Hub</a> · <a href="https://github.com/fahitakrim/Orbit-Board">Orbit-Board</a> · <a href="https://github.com/fahitakrim/Orbitwall">Orbitwall</a></sub>
 </p>
 
 <br/>
 
 <p align="center">
-  <img src="./stack.png" width="100%" alt="Core Build Stack & AI Workflow Stack" />
+  <img src="./stack_build.png" width="430" alt="Core Build Stack" />
+  <img src="./stack_ai.png" width="430" alt="AI Workflow Stack" />
 </p>
 
 <p align="center">
