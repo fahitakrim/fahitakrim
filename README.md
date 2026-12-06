@@ -1,6 +1,6 @@
 <p align="center">
   <a href="http://localhost:3000">
-    <img src="./hero.png" width="870" alt="Fahim Takrim — Just love make thing's Fun" />
+    <img src="./hero.png" width="870" alt="Fahim Takrim — Just love to make thing's Fun" />
   </a>
 </p>
 
