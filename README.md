@@ -1,6 +1,6 @@
 <p align="center">
   <a href="http://localhost:3000">
-    <img src="./hero.png" width="870" alt="Fahim Takrim — -Just love to make thing's Fun" />
+    <img src="./hero.png" width="870" alt="Fahim Takrim — Love to make things fun" />
   </a>
 </p>
 
@@ -27,6 +27,15 @@
 
 <p align="center">
   <sub>Tap any card to download APK · <a href="https://github.com/fahitakrim/my-artifacts">Release Hub</a> · <a href="https://github.com/fahitakrim/Orbit-Board">Orbit-Board</a> · <a href="https://github.com/fahitakrim/Orbitwall">Orbitwall</a></sub>
+</p>
+
+<br/>
+
+### Coming Soon
+
+<p align="center">
+  <img src="./app_orbit_gallery.png" width="430" alt="Orbit Gallery — Coming Soon" />
+  <img src="./app_orbit_dial.png" width="430" alt="Orbit Dial — Coming Soon" />
 </p>
 
 <br/>
