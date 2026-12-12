@@ -19,11 +19,11 @@
 ### My Apps
 
 <p align="center">
+  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitdial-v1.0/Orbit-Dial-v1.0-arm64-release.apk"><img src="./app_orbit_dial_v1.png" width="430" alt="Orbit Dial v1.0 — Download APK" /></a>
   <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.2.0/Orbit-Board-v2.2.0-arm64-stable-release.apk"><img src="./app_orbit_board.png" width="430" alt="Orbit Board v2.2.0 — Download APK" /></a>
   <a href="https://github.com/fahitakrim/my-artifacts/releases/download/v3.6.3/Orbit-Music-v3.6.3.apk"><img src="./app_orbit_music.png" width="430" alt="Orbit Music v3.6.3 — Download APK" /></a>
   <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.0.0/Orbit-Music-Extended-v1.0.0.apk"><img src="./app_orbit_music_ext.png" width="430" alt="Orbit Music Extended v1.0.0 — Download APK" /></a>
   <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitwall-latest/Orbitwall.apk"><img src="./app_orbitwall.png" width="430" alt="Orbitwall v1.1.5 — Download APK" /></a>
-  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitdial-v1.0/Orbit-Dial-v1.0-arm64-release.apk"><img src="./app_orbit_dial.png" width="430" alt="Orbit Dial v1.0 — Download APK" /></a>
 </p>
 
 <p align="center">
