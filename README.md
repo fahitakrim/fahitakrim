@@ -19,7 +19,7 @@
 ### My Apps
 
 <p align="center">
-  <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/v3.8.8"><img src="./app_orbit_music.png" width="430" alt="Orbit Music v3.8.8 — Release Page" /></a>
+  <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/v3.8.8"><img src="./app_orbit_music_v388.png" width="430" alt="Orbit Music v3.8.8 — Release Page" /></a>
   <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitdial-v1.0.2"><img src="./app_orbit_dial_v102.png" width="430" alt="Orbit Dial v1.0.2 — Release Page" /></a>
   <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.2.0"><img src="./app_orbit_board.png" width="430" alt="Orbit Board v2.2.0 — Release Page" /></a>
   <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitmusic-extended-v1.0.0"><img src="./app_orbit_music_ext.png" width="430" alt="Orbit Music Extended v1.0.0 — Release Page" /></a>
