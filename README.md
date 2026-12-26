@@ -19,15 +19,38 @@
 ### My Apps
 
 <p align="center">
-  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitdial-v1.0.2/Orbit-Dial-v1.0.2-arm64-release.apk"><img src="./app_orbit_dial_v102.png" width="430" alt="Orbit Dial v1.0.2 — Download APK" /></a>
-  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.2.0/Orbit-Board-v2.2.0-arm64-stable-release.apk"><img src="./app_orbit_board.png" width="430" alt="Orbit Board v2.2.0 — Download APK" /></a>
-  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/v3.6.3/Orbit-Music-v3.6.3.apk"><img src="./app_orbit_music.png" width="430" alt="Orbit Music v3.6.3 — Download APK" /></a>
-  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.0.0/Orbit-Music-Extended-v1.0.0.apk"><img src="./app_orbit_music_ext.png" width="430" alt="Orbit Music Extended v1.0.0 — Download APK" /></a>
-  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitwall-latest/Orbitwall.apk"><img src="./app_orbitwall.png" width="430" alt="Orbitwall v1.1.5 — Download APK" /></a>
+  <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitdial-v1.0.2"><img src="./app_orbit_dial_v102.png" width="430" alt="Orbit Dial v1.0.2 — Release Page" /></a>
+  <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.2.0"><img src="./app_orbit_board.png" width="430" alt="Orbit Board v2.2.0 — Release Page" /></a>
+  <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/v3.8.8"><img src="./app_orbit_music.png" width="430" alt="Orbit Music v3.8.8 — Release Page" /></a>
+  <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitmusic-extended-v1.0.0"><img src="./app_orbit_music_ext.png" width="430" alt="Orbit Music Extended v1.0.0 — Release Page" /></a>
+  <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitwall-v1.1.5"><img src="./app_orbitwall.png" width="430" alt="Orbitwall v1.1.5 — Release Page" /></a>
 </p>
 
 <p align="center">
-  <sub>Tap any card to download APK · <a href="https://github.com/fahitakrim/my-artifacts">Release Hub</a> · <a href="https://github.com/fahitakrim/Orbit-Board">Orbit-Board</a> · <a href="https://github.com/fahitakrim/Orbitwall">Orbitwall</a></sub>
+  <b>Direct Downloads:</b><br/>
+  <sub>
+    <b>Orbit Music (v3.8.8):</b>
+    <a href="https://github.com/fahitakrim/my-artifacts/releases/download/v3.8.8/Orbit-Music-v3.8.8-arm64-v8a-release.apk">ARM64</a> ·
+    <a href="https://github.com/fahitakrim/my-artifacts/releases/download/v3.8.8/Orbit-Music-v3.8.8-universal-release.apk">Universal</a>
+    &nbsp;|&nbsp;
+    <b>Orbit Dial (v1.0.2):</b>
+    <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitdial-v1.0.2/Orbit-Dial-v1.0.2-arm64-release.apk">ARM64</a> ·
+    <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitdial-v1.0.2/Orbit-Dial-v1.0.2-universal-release.apk">Universal</a>
+    &nbsp;|&nbsp;
+    <b>Orbit Board (v2.2.0):</b>
+    <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.2.0/Orbit-Board-v2.2.0-arm64-stable-release.apk">ARM64</a> ·
+    <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.2.0/Orbit-Board-v2.2.0-universal-stable-release.apk">Universal</a>
+    <br/>
+    <b>Orbit Music Extended (v1.0.0):</b>
+    <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.0.0/Orbit-Music-Extended-v1.0.0.apk">APK</a>
+    &nbsp;|&nbsp;
+    <b>Orbitwall (v1.1.5):</b>
+    <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitwall-latest/Orbitwall.apk">APK</a>
+  </sub>
+</p>
+
+<p align="center">
+  <sub>Tap any card to open its release page · <a href="https://github.com/fahitakrim/my-artifacts">Release Hub</a> · <a href="https://github.com/fahitakrim/Orbit-Board">Orbit-Board</a> · <a href="https://github.com/fahitakrim/Orbitwall">Orbitwall</a></sub>
 </p>
 
 <br/>
