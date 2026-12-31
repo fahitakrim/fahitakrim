@@ -19,11 +19,11 @@
 ### My Apps
 
 <p align="center">
-  <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.6.9"><img src="./app_orbit_board.png" width="430" alt="Orbit Board v2.6.9 — Latest Release" /></a>
-  <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/v3.9.1"><img src="./app_orbit_music.png" width="430" alt="Orbit Music v3.9.1 — Latest Release" /></a>
-  <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitmusic-extended-v1.4.6"><img src="./app_orbit_music_ext.png" width="430" alt="Orbit Music Extended v1.4.6 — Latest Release" /></a>
-  <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitdial-v1.0.2"><img src="./app_orbit_dial_v102.png" width="430" alt="Orbit Dial v1.0.2 — Latest Release" /></a>
-  <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitwall-v1.1.5"><img src="./app_orbitwall.png" width="430" alt="Orbitwall v1.1.5 — Latest Release" /></a>
+  <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.6.9"><img src="./app_orbit_board.png?v=2" width="420" alt="Orbit Board v2.6.9 — Latest Release" /></a>
+  <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/v3.9.1"><img src="./app_orbit_music.png?v=2" width="420" alt="Orbit Music v3.9.1 — Latest Release" /></a>
+  <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitmusic-extended-v1.4.6"><img src="./app_orbit_music_ext.png?v=2" width="420" alt="Orbit Music Extended v1.4.6 — Latest Release" /></a>
+  <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitdial-v1.0.2"><img src="./app_orbit_dial_v102.png?v=2" width="420" alt="Orbit Dial v1.0.2 — Latest Release" /></a>
+  <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitwall-v1.1.5"><img src="./app_orbitwall.png?v=2" width="420" alt="Orbitwall v1.1.5 — Latest Release" /></a>
 </p>
 
 <p align="center">
