@@ -18,16 +18,47 @@
 
 ### My Apps
 
-<p align="center">
-  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.6.9/Orbit-Board-v2.6.9-arm64-stable-release.apk"><img src="./app_orbit_board.png" width="430" alt="Orbit Board v2.6.9 — Download APK" /></a>
-  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitdial-v1.0.2/Orbit-Dial-v1.0.2-arm64-release.apk"><img src="./app_orbit_dial_v102.png" width="430" alt="Orbit Dial v1.0.2 — Download APK" /></a>
-  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/v3.6.3/Orbit-Music-v3.6.3.apk"><img src="./app_orbit_music.png" width="430" alt="Orbit Music v3.6.3 — Download APK" /></a>
-  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.0.0/Orbit-Music-Extended-v1.0.0.apk"><img src="./app_orbit_music_ext.png" width="430" alt="Orbit Music Extended v1.0.0 — Download APK" /></a>
-  <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitwall-latest/Orbitwall.apk"><img src="./app_orbitwall.png" width="430" alt="Orbitwall v1.1.5 — Download APK" /></a>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="450">
+      <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.6.9"><img src="./app_orbit_board.png" width="420" alt="Orbit Board v2.6.9 — View Release" /></a><br/>
+      <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.6.9/Orbit-Board-v2.6.9-arm64-stable-release.apk"><img src="https://img.shields.io/badge/ARM64-24.1_MB-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Orbit Board ARM64" /></a>
+      &nbsp;
+      <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.6.9/Orbit-Board-v2.6.9-universal-stable-release.apk"><img src="https://img.shields.io/badge/Universal-46.4_MB-181A22?style=for-the-badge&logo=android&logoColor=white" alt="Orbit Board Universal" /></a>
+    </td>
+    <td align="center" width="450">
+      <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/v3.9.1"><img src="./app_orbit_music.png" width="420" alt="Orbit Music v3.9.1 — View Release" /></a><br/>
+      <a href="https://github.com/fahitakrim/my-artifacts/releases/download/v3.9.1/Orbit-Music-v3.9.1-arm64.apk"><img src="https://img.shields.io/badge/ARM64-12.7_MB-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Orbit Music ARM64" /></a>
+      &nbsp;
+      <a href="https://github.com/fahitakrim/my-artifacts/releases/download/v3.9.1/Orbit-Music-v3.9.1-universal.apk"><img src="https://img.shields.io/badge/Universal-12.8_MB-181A22?style=for-the-badge&logo=android&logoColor=white" alt="Orbit Music Universal" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="450">
+      <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitmusic-extended-v1.4.6"><img src="./app_orbit_music_ext.png" width="420" alt="Orbit Music Extended v1.4.6 — View Release" /></a><br/>
+      <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.4.6/Orbit-Music-Extended-v1.4.6-arm64.apk"><img src="https://img.shields.io/badge/ARM64-13.9_MB-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Orbit Music Extended ARM64" /></a>
+      &nbsp;
+      <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.4.6/Orbit-Music-Extended-v1.4.6-universal.apk"><img src="https://img.shields.io/badge/Universal-14.0_MB-181A22?style=for-the-badge&logo=android&logoColor=white" alt="Orbit Music Extended Universal" /></a>
+    </td>
+    <td align="center" width="450">
+      <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitdial-v1.0.2"><img src="./app_orbit_dial_v102.png" width="420" alt="Orbit Dial v1.0.2 — View Release" /></a><br/>
+      <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitdial-v1.0.2/Orbit-Dial-v1.0.2-arm64-release.apk"><img src="https://img.shields.io/badge/ARM64-3.1_MB-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Orbit Dial ARM64" /></a>
+      &nbsp;
+      <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitdial-v1.0.2/Orbit-Dial-v1.0.2-universal-release.apk"><img src="https://img.shields.io/badge/Universal-3.2_MB-181A22?style=for-the-badge&logo=android&logoColor=white" alt="Orbit Dial Universal" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitwall-v1.1.5"><img src="./app_orbitwall.png" width="420" alt="Orbitwall v1.1.5 — View Release" /></a><br/>
+      <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitwall-v1.1.5/Orbitwall-v1.1.5.apk"><img src="https://img.shields.io/badge/ARM64-2.7_MB-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Orbitwall ARM64" /></a>
+      &nbsp;
+      <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitwall-v1.1.5/Orbitwall-v1.1.5.apk"><img src="https://img.shields.io/badge/Universal-2.7_MB-181A22?style=for-the-badge&logo=android&logoColor=white" alt="Orbitwall Universal" /></a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <sub>Tap any card to download APK · <a href="https://github.com/fahitakrim/my-artifacts">Release Hub</a> · <a href="https://github.com/fahitakrim/Orbit-Board">Orbit-Board</a> · <a href="https://github.com/fahitakrim/Orbitwall">Orbitwall</a></sub>
+  <sub>Tap any card to view its latest release notes · Use ARM64 / Universal buttons to download · <a href="https://github.com/fahitakrim/my-artifacts">Release Hub</a> · <a href="https://github.com/fahitakrim/Orbit-Board">Orbit-Board</a> · <a href="https://github.com/fahitakrim/Orbitwall">Orbitwall</a></sub>
 </p>
 
 <br/>
